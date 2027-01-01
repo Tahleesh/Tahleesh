@@ -2,11 +2,6 @@
   <img src="./assets/shadow-banner.gif" alt="Tahleesh — Shadow System. Original violet anime hunter artwork inspired by Solo Leveling. Computer Science student at PTUK, Palestine. Arise. Build. Evolve." width="100%">
 </p>
 
-<p align="center">
-  <b>Computer Science @ PTUK</b> · Software Development · Artificial Intelligence
-  <br>
-  <a href="https://github.com/Tahleesh?tab=repositories">Explore my repositories</a>
-</p>
 
 <p align="center">
   <img src="./assets/shadow-quest.gif" alt="System notification: A new quest has appeared. Learn something new. Build something useful. Keep leveling up." width="100%">
@@ -17,13 +12,13 @@
 </p>
 
 <details>
-<summary>View skill list</summary>
+<summary><code>View skill list</code></summary>
 
-**Languages:** Java · Python · JavaScript · C++ · Dart · PHP
-
-**Frameworks &amp; runtimes:** Flutter · Node.js · Express · FastAPI · Bootstrap · jQuery
-
-**Data &amp; developer tools:** MySQL · MongoDB · Git · GitHub · Docker · VS Code
+| Category | Skills |
+| --- | --- |
+| Languages | Java · Python · JavaScript · C++ · Dart · PHP |
+| Frameworks & runtimes | Flutter · Node.js · Express · FastAPI · Bootstrap · jQuery |
+| Data & developer tools | MySQL · MongoDB · Git · GitHub · Docker · VS Code |
 
 </details>
 
@@ -36,3 +31,4 @@
 <p align="center">
   <sub><a href="https://github.com/Tahleesh">GitHub activity</a> · Solo Leveling–inspired design · Keep leveling up.</sub>
 </p>
+<p align="center"><img src="https://img.shields.io/badge/Computer%20Science%20%40%20PTUK-472361?style=for-the-badge" alt="Computer Science @ PTUK"> <img src="https://img.shields.io/badge/Software%20Development-472361?style=for-the-badge" alt="Software Development"> <img src="https://img.shields.io/badge/Artificial%20Intelligence-472361?style=for-the-badge" alt="Artificial Intelligence"><br><a href="https://github.com/Tahleesh?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-6d3894?style=for-the-badge" alt="Explore my repositories"></a></p>
