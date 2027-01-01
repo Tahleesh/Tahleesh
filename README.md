@@ -12,7 +12,7 @@
 </p>
 
 <details>
-<summary><a href="#skill-list"><img src="https://img.shields.io/badge/View%20skill%20list-512770?style=for-the-badge" alt="View skill list"></a></summary>
+<summary><a href="#user-content-skill-list"><img src="https://img.shields.io/badge/View%20skill%20list-512770?style=for-the-badge" alt="View skill list"></a></summary>
 
 ### Skill list
 
