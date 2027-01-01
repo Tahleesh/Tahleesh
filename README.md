@@ -12,7 +12,9 @@
 </p>
 
 <details>
-<summary><code>View skill list</code></summary>
+<summary><a href="#skill-list"><img src="https://img.shields.io/badge/View%20skill%20list-512770?style=for-the-badge" alt="View skill list"></a></summary>
+
+### Skill list
 
 | Category | Skills |
 | --- | --- |
