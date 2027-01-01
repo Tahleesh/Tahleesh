@@ -1,0 +1,50 @@
+name: Refresh contribution orbit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/contributions.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-orbit
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate a purple contribution snake GIF
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Tahleesh
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/contributions.gif?color_snake=#d5a6ff&color_dots=#221a39,#462f75,#704ab0,#a36ce8,#d1adff&color_background=#0b0718
+
+      - name: Save image only when changed
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          test -s assets/contributions.gif
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/contributions.gif
+          if git diff --cached --quiet; then
+            echo 'No image updates.'
+            exit 0
+          fi
+          git commit -m 'chore: refresh contribution animation'
+          git push origin "HEAD:${BRANCH}"
