@@ -36,7 +36,7 @@
 ## Contribution orbit
 
 <p align="center">
-  <img src="./assets/contributions.gif" alt="Violet snake animation generated from the visible GitHub contribution calendar, or an awaiting-sync message before the first run." width="100%">
+  <img src="https://raw.githubusercontent.com/Tahleesh/Tahleesh/refs/heads/main/assets/contributions.gif" alt="Violet snake animation generated from the visible GitHub contribution calendar" width="100%">
 </p>
 
 <p align="center">
