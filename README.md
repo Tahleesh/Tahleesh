@@ -11,16 +11,6 @@
   <img src="./assets/shadow-skills.gif" alt="Skill tree — Languages: Java, Python, JavaScript, C++, Dart, PHP. Frameworks and runtimes: Flutter, Node.js, Express, FastAPI, Bootstrap, jQuery. Data and developer tools: MySQL, MongoDB, Git, GitHub, Docker, VS Code." width="100%">
 </p>
 
-<details>
-<summary><code>View skill list</code></summary>
-
-| Category | Skills |
-| --- | --- |
-| Languages | Java · Python · JavaScript · C++ · Dart · PHP |
-| Frameworks & runtimes | Flutter · Node.js · Express · FastAPI · Bootstrap · jQuery |
-| Data & developer tools | MySQL · MongoDB · Git · GitHub · Docker · VS Code |
-
-</details>
 
 ## Shadow Army — Contributions
 
